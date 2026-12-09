@@ -9,6 +9,7 @@
 #define PASSWORD_LENGTH 32
 #define NICKNAME_LENGTH 64
 #define GAME_NAME_LENGTH 48
+#define GAME_TYPE_COUNT 4
 
 typedef struct {
     char id[ID_LENGTH];
@@ -19,6 +20,9 @@ typedef struct {
     int total_wins;
     int total_losses;
     int total_draws;
+    unsigned int achievement_flags;
+    int games_played_by_game[GAME_TYPE_COUNT];
+    int games_won_by_game[GAME_TYPE_COUNT];
 } Player;
 
 typedef enum {
@@ -44,7 +48,9 @@ typedef struct {
 } AppState;
 
 /* 프로그램 진입 및 메뉴 */
-int run_app(void);
+int initialize_app(void);
+void run_app_loop(void);
+void shutdown_app(void);
 int show_menu(void);
 
 /* 계정 관리: 배열에 계정을 등록하고 로그인 대상을 찾는다. */

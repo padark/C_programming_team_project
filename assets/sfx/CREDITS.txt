@@ -1,0 +1,21 @@
+Lucky Arcade - Sound Sources
+
+The project uses these four sound effects from Pixabay. The Pixabay Content License does not require attribution, but the sources are listed here for project documentation.
+
+Card deal: "Cinematic Whoosh | Dragon-Studio" by DRAGON-STUDIO
+https://pixabay.com/sound-effects/film-special-effects-cinematic-whoosh-dragon-studio-441023/
+Saved as: card_deal.mp3
+
+Roulette: "Spinning roulette wheel" by spinopel
+https://pixabay.com/sound-effects/film-special-effects-spinning-roulette-wheel-429832/
+Saved as: roulette_spin.mp3
+
+Dice: "Dice" by u_qpfzpydtro
+https://pixabay.com/sound-effects/film-special-effects-dice-142528/
+Saved as: dice_roll.mp3
+
+Slots: "slot machine reels sound" by aghirlandaio (Freesound)
+https://pixabay.com/sound-effects/film-special-effects-slot-machine-reels-sound-30276/
+Saved as: slot_spin.mp3. Playback seeks to the reel section at 2 seconds and fades/stops near 6 seconds.
+
+License summary: https://pixabay.com/service/license-summary/
